@@ -20,7 +20,7 @@ export default function HeroLeft() {
         transition={{ delay: 0.15 }}
         className="text-3xl md:text-4xl font-bold mt-2 bg-gradient-to-r from-cyan-400 to-violet-500 bg-clip-text text-transparent"
       >
-        Bioinformatics & AI Engineer
+        Bioinformatics & AIML
       </motion.h2>
 
       <motion.div
@@ -66,7 +66,7 @@ export default function HeroLeft() {
         </a>
 
         <a
-          href="/Ayush_Dhote_CV.pdf"
+          href="/AYUSH DHOTE CV BTECH.pdf"
           download
           className="flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3 text-sm font-semibold text-white tracking-wide hover:border-cyan-400 hover:text-cyan-400 transition-colors"
         >

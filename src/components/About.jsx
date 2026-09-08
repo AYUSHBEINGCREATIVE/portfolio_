@@ -10,7 +10,8 @@ const timeline = [
   { icon: BarChart3, year: "2024", tag: "PROJECT", title: "Real-Time Data Dashboard", subtitle: "MongoDB · Plotly Dash · Power BI", desc: "Multi-source real-time data visualization pipeline with interactive dashboards and analytics.", color: "#a78bfa" },
   { icon: Dna, year: "2023 – Ongoing", tag: "PROJECT", title: "Rosalind Bioinformatics Problem Set", subtitle: "Python · Algorithms · Bioinformatics", desc: "Active pursuit of algorithmic bioinformatics challenges — DNA/RNA manipulation, sequence alignment.", color: "#f59e0b" },
   { icon: Trophy, year: "2026", tag: "WINNER", title: "ICRTB Expo — Road Panels", subtitle: "Bamboo–Plastic Composite", desc: "Award-winning flood-resilient road panel design for North-East India infrastructure.", color: "#facc15" },
-  { icon: Rocket, year: "2027", tag: "GOAL", title: "AI Drug Repurposing Pipeline", subtitle: "Target project", desc: "Gene retrieval → PDB fetch → AutoDock Vina docking → MongoDB → publication-grade results.", color: "#34d399" },
+  // { icon: Rocket, year: "2027", tag: "GOAL", title: "AI Drug Repurposing Pipeline", subtitle: "Target project", desc: "Gene retrieval → PDB fetch → AutoDock Vina docking → MongoDB → publication-grade results.", color: "#34d399" },
+  { icon: Rocket, year: "2026 – Ongoing", tag: "RESEARCH", title: "Multimodal Diabetic Retinopathy Analysis", subtitle: "MMRDR · CFP · UWF · OCT", desc: "Analysis of the MMRDR multimodal retinal dataset, including DR grading, lesion patterns, image-quality assessment, and preparation for AI/ML model development.", color: "#34d399" },
 ];
 
 export default function About() {
