@@ -20,7 +20,7 @@ export default function HeroLeft() {
         transition={{ delay: 0.15 }}
         className="text-3xl md:text-4xl font-bold mt-2 bg-gradient-to-r from-cyan-400 to-violet-500 bg-clip-text text-transparent"
       >
-        Bioinformatics & AIML
+        AIML in HealthCare 
       </motion.h2>
 
       <motion.div
@@ -46,8 +46,8 @@ export default function HeroLeft() {
         className="text-gray-400 text-base leading-relaxed mt-6 max-w-lg"
       >
         I build intelligent solutions at the intersection of biology and
-        technology. My work spans bioinformatics, machine learning, and software
-        engineering to solve real-world challenges in healthcare, genomics, and
+        technology. My work spans biomedical ,bioinformatics, machine learning, and software
+        engineering to solve real-world challenges in healthcare and
         biomedical research.
       </motion.p>
 
